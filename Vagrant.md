@@ -53,3 +53,19 @@ Vagrant.configure("2") do |config|
   # ...
 end
 ```
+
+なお、:pathには、gist上のソースコードも指定できる
+
+#### 外部ファイルを用いない場合
+
+```ruby
+# filename : Vagrantfile
+$script = <<SCRIPT
+sudo yum install -y git
+SCRIPT
+Vagrant.configure("2") do |config|
+  # ...
+  config.vm.provision :shell, :inline: $script
+  # ...
+end
+```

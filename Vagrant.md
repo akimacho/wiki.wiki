@@ -34,3 +34,22 @@ $ vagrant box fedora19 https://dl.dropboxusercontent.com/u/86066173/fedora-19.bo
 $ vagrant up
 ```
 
+### プロビジョニング
+
+provisioning : 準備、提供、設備
+
+`vagrant up`した時にシェルスクリプトを自動実行させる。
+
+```bash
+#!/usr/bin/env bash
+yum install -y git gcc
+```
+
+```ruby
+# filename : Vagrantfile
+Vagrant.configure("2") do |config|
+  # ...
+  config.vm.provision :shell, :path => "bootstrap.sh"
+  # ...
+end
+```

@@ -6,6 +6,10 @@
 $ vagrant init [box-name] [box-url]
 ```
 
+URLは以下のサイトで調べる。
+
+https://atlas.hashicorp.com/boxes/search
+
 exmaple
 
 ```bash

@@ -8,13 +8,13 @@ $ vagrant init [box-name] [box-url]
 
 exmaple
 
-```sh
+```bash
 vagrant init chef/centos6.5
 ```
 
 ## ボックスを追加する
 
-```sh
+```bash
 $ vagrant box add NAME URL
 ```
 
@@ -24,13 +24,13 @@ http://www.vagrantbox.es/
 
 example
 
-```sh
+```bash
 $ vagrant box fedora19 https://dl.dropboxusercontent.com/u/86066173/fedora-19.box
 ```
 
 ### 仮想マシンの生成
 
-```sh
+```bash
 $ vagrant up
 ```
 
@@ -42,7 +42,7 @@ provisioning : 準備、提供、設備
 
 ```bash
 #!/usr/bin/env bash
-yum install -y git gcc
+sudo yum install -y git gcc
 ```
 
 ```ruby

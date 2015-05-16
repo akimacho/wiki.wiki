@@ -1,0 +1,1 @@
+https://docs.vagrantup.com/v2/

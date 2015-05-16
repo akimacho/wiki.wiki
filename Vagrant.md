@@ -38,6 +38,40 @@ $ vagrant box fedora19 https://dl.dropboxusercontent.com/u/86066173/fedora-19.bo
 $ vagrant up
 ```
 
+### 仮想マシンへのログイン
+
+```bash
+$ vagrant ssh
+```
+
+### 仮想マシンの状態を確認する
+
+```bash
+$ vagrant status
+```
+
+### 仮想マシンのシャットダウン
+
+```bash
+$ vagrant halt
+```
+
+### 仮想マシンの保留
+
+`vagrant halt`はシャットダウンするので、再び仮想マシンを起動（スタートアップ）する必要がある。
+
+`vagrant suspend`はマシンの状態を保留し、`vagrant up`でその状態から復帰することになる。
+
+```bash
+$ vagrant suspend
+```
+
+### 仮想マシンの削除
+
+```bash
+$ vagrant destroy
+```
+
 ### プロビジョニング
 
 provisioning : 準備、提供、設備

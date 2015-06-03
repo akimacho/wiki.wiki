@@ -1,1 +1,1 @@
-# Web Application Framework --- Amon2
+# WAF - Amon2

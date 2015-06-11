@@ -50,6 +50,14 @@ output [MSB : LSB] バス名;
 wire   [MSB : LSB]　バス名;
 ```
 
+* aaa
+* bbb
+* ccc
+
+1. aaa
+1. aaa
+1. aaa
+
 例
 
 ```verilog

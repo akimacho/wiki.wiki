@@ -44,7 +44,7 @@ wire 信号名;
 
 2ビット以上の情報を格納する変数（バス）．
 
-```
+```hogehoge
 input  [MSB : LSB] バス名;
 output [MSB : LSB] バス名;
 wire   [MSB : LSB]　バス名;

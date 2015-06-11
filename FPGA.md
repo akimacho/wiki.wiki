@@ -95,11 +95,16 @@ assign ネット型変数 = 論理式;
 
 イベント式の内容が発生したときに，always以降の命令を実行する．
 
-
-
 ```verilog
 always @(イベント式1 or イベント式2 or ...)
 // イベントが発生したら，以下の処理を実行する
+  proc1
+// 複数文を記述するには，begin - endブロックを使用する
+always @(イベント式1 or イベント式2 or ...)
+begin
+  proc1
+  proc2
+end
 ```
 
 ```verilog
@@ -113,7 +118,59 @@ always @(posedge 信号名)
 always @(negedge 信号名)
 ```
 
-## 演算子
+## ノンブロッキング代入文
+
+同時に処理される．順序回路には，ノンブロッキング代入文を用いる．
+
+```verilog
+信号名1 <= 信号名2;
+```
+
+## 条件分岐
+
+### if文
+
+```verilog
+if (条件式1) 
+  proc1;
+else if (条件式2)
+  proc2;
+else 
+  proc3;
+```
+
+複数の文を記述する場合，begin-endブロックを使用する．
+
+```verilog
+if (条件式1)
+begin
+  proc11;
+  proc12
+end
+else if (条件式2)
+begin
+  proc21;
+  proc22;
+  proc23;
+else 
+begin
+  proc31;
+  proc32;
+end
+```
+
+## case文
+
+```verilog
+case (信号名)
+  信号名の値1 : proc1;
+  信号名の値2 : proc2;
+  ...
+  default    : procEX;
+endcase
+```
+
+# 演算子
 
 ### 算術演算子
 
@@ -147,6 +204,30 @@ always @(negedge 信号名)
 |1|true|
 |x|unknown|
 |Z|high-impedance|
+
+## インスタンス構文
+
+モジュールをインスタンス化する．
+
+```verilog
+モジュール名 インスタンス名(ポート接続名);
+```
+
+例
+
+```verilog
+Decoder decoder1(.Q(Q), .SEG(SEG));
+```
+
+## コンポーネント宣言
+
+モジュールをインスタンス化する．
+
+```verilog
+componet コンポーネント名
+  port(ポート宣言)
+end component;
+```
 
 # 参考文献
 

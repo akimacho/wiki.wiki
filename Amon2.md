@@ -13,6 +13,26 @@ config/
 ├── production.pl
 └── test.pl
 ```
+
+## lib以下のファイル構成
+
+```
+lib/
+├── MyApp
+│   ├── DB
+│   │   ├── Row.pm
+│   │   └── Schema.pm
+│   ├── DB.pm
+│   ├── Web
+│   │   ├── Dispatcher.pm
+│   │   ├── Plugin
+│   │   │   └── Session.pm
+│   │   ├── View.pm
+│   │   └── ViewFunctions.pm
+│   └── Web.pm
+└── MyApp.pm
+```
+
 ## コンテキスト
 
 デフォルトで用意されるコンテキストクラス
@@ -27,3 +47,32 @@ MyAppとMyApp周辺のクラス図は以下のようになっている。
 ![MyApp-UML-Class](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
 
 コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。
+
+## コントローラ
+
+lib/MyApp/Web/Dispatcher.pmで実装されている。
+
+URLとアクションのマッピングには、Amon2::Web::Dispatcher::RouterBoomを用いる。
+
+Amon2::Web::Dispatcher::RouterBoomは、[Router::Boom](https://github.com/akimacho/wiki/wiki/Router::Boom)のバインディングである。
+
+
+
+```perl
+package MyApp::Web::Dispatcher;
+use strict;
+use warnings;
+use utf8;
+use Amon2::Web::Dispatcher::RouterBoom;
+get '/' => sub {
+    # $cはMyApp::Webのインスタンス（コンテキストオブジェクト）である
+    $c = shift;
+    # レスポンスオブジェクトを返す
+    return $c->render('index.tt');
+}
+1;
+```
+
+# 参考
+
+tokuhirom、”Amon2によるWebアプリケーションの高速開発”、Perl徹底攻略

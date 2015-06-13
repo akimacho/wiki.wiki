@@ -78,4 +78,4 @@ Tengを使って実現されている。
 
 # 参考
 
-tokuhirom、”Amon2によるWebアプリケーションの高速開発”、Perl徹底攻略
+tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)

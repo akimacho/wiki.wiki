@@ -48,15 +48,13 @@ MyAppとMyApp周辺のクラス図は以下のようになっている。
 
 コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。
 
-## コントローラ
+## コントローラ - MyApp::Web::Dispatcher
 
-lib/MyApp/Web/Dispatcher.pmで実装されている。
+lib/MyApp/Web/Dispatcher.pm。
 
 URLとアクションのマッピングには、Amon2::Web::Dispatcher::RouterBoomを用いる。
 
 Amon2::Web::Dispatcher::RouterBoomは、[Router::Boom](https://github.com/akimacho/wiki/wiki/Router::Boom)のバインディングである。
-
-
 
 ```perl
 package MyApp::Web::Dispatcher;
@@ -82,6 +80,14 @@ get '/' => sub {
 }
 1;
 ```
+
+
+## ビュー - MyApp::Web::View
+
+lib/MyApp/Web/View.pm
+
+テンプレートエンジンには、[Text::Xslate](https://github.com/akimacho/wiki/wiki/Text::Xslate)を用いる。
+
 ## MyApp::DB
 
 Tengを使って実現されている。

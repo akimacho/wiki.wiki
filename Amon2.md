@@ -33,7 +33,7 @@ lib/
 └── MyApp.pm
 ```
 
-## コンテキスト
+## コンテキスト - MyApp and MyApp::Web
 
 デフォルトで用意されるコンテキストクラス
 
@@ -42,11 +42,17 @@ MyApp.pm   # CLIなどのためのコンテキストオブジェクト
 MyApp::Web # Webアプリに特化したコンテキストオブジェクト
 ```
 
+コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。
+
+## コンテキストクラスの継承関係
+
 MyAppとMyApp周辺のクラス図は以下のようになっている。
 
 ![MyApp-UML-Class](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
 
-コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。
+https://metacpan.org/pod/Amon2
+
+https://metacpan.org/pod/Amon2::Web
 
 ## コントローラ - MyApp::Web::Dispatcher
 

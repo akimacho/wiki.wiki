@@ -46,13 +46,15 @@ MyApp::Web # Webアプリに特化したコンテキストオブジェクト
 
 ## コンテキストクラスの継承関係
 
-MyAppとMyApp周辺のクラス図は以下のようになっている。
-
-![MyApp-UML-Class](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
+MyAppはAmon2のサブクラス、MyApp::WebはMyAppとAmon2::Webのサブクラスである。
 
 https://metacpan.org/pod/Amon2
 
 https://metacpan.org/pod/Amon2::Web
+
+MyAppとMyApp周辺のクラス図は以下のようになっている。
+
+![MyApp-UML-Class](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
 
 ## コントローラ - MyApp::Web::Dispatcher
 
@@ -86,7 +88,6 @@ get '/' => sub {
 }
 1;
 ```
-
 
 ## ビュー - MyApp::Web::View
 

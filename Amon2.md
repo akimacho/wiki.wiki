@@ -24,6 +24,6 @@ MyApp::Web # Webアプリに特化したコンテキストオブジェクト
 
 MyAppとMyApp周辺のクラス図は以下のようになっている。
 
-[img](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
+![MyApp-UML-Class](https://github.com/akimacho/wiki/blob/master/img/Amon2_UML.png)
 
 コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。

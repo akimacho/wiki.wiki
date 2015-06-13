@@ -6,6 +6,8 @@ https://metacpan.org/pod/Text::Xslate
 
 ## TTerseシンタックス
 
+https://metacpan.org/pod/Text::Xslate::Syntax::TTerse
+
 ```perl
 use strict;
 use warnings;

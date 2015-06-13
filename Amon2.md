@@ -67,6 +67,7 @@ use Amon2::Web::Dispatcher::RouterBoom;
 get '/' => sub {
     # $cはMyApp::Webのインスタンス(コンテキストオブジェクト)である
     $c = shift;
+
     # データベースハンドル
     # $c->dbh
     # Amon2::Web::Request(Plack::Request)
@@ -75,6 +76,7 @@ get '/' => sub {
     # 例
     # # 自動的に文字コードのデコードがされている
     # $c->req->param('q')
+
     # レスポンスオブジェクトを返す
     return $c->render('index.tt');
 }
@@ -83,6 +85,10 @@ get '/' => sub {
 ## MyApp::DB
 
 Tengを使って実現されている。
+
+## トリガ機構
+
+https://metacpan.org/pod/Amon2::Trigger
 
 # 参考
 

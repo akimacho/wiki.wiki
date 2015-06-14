@@ -14,7 +14,7 @@ $teng->do(q{
 });
 ```
 
-## Teng#insert()
+## Teng#insert
 
 https://metacpan.org/pod/Teng#row-teng-insert-table_name-row_data
 
@@ -24,7 +24,7 @@ https://metacpan.org/pod/Teng#row-teng-insert-table_name-row_data
 my $row = $teng->insert(
     'user',# テーブル名
     {
-        id => 1, 
+        id => 1,
         name => 'walf443', 
         age => 26, 
     }
@@ -92,6 +92,29 @@ my $iter = $teng->search_named(
 );
 ```
 
+## Teng#delete
+
+```perl
+# 特定のデータを削除する
+# 削除した行の行番号が返る
+my $delete_row_count = $teng->delete(
+    'user', # テーブル名
+    {# 削除条件
+        id => [1, 2], 
+    }, 
+);
+```
+
+## Teng::Row#delete
+
+```perl
+# Teng::IteraterのnextメソッドはTeng::Rowオブジェクトを返す
+while (my $row = $iter->next) {
+    # 現在の行オブジェクトの属性値を削除する
+    $row->delete;
+}
+```
+
 ## Teng::Row#get
 
 https://metacpan.org/pod/Teng::Row#row-get_columns
@@ -99,6 +122,22 @@ https://metacpan.org/pod/Teng::Row#row-get_columns
 ```perl
 # すべての行の属性値を返す
 p $row->get_columns;
+```
+
+## Teng#update
+
+```perl
+# データを更新する
+# 更新した行の行番号を返す
+my $update_row_count = $teng->update(
+    'user',# テーブル名
+    {# 更新する行の属性値
+        name => 'hoge',
+    },
+    {# 更新する行の指定条件
+        id => 3
+    }
+);
 ```
 
 ## Teng::Iterator#next

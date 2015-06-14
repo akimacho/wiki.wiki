@@ -48,7 +48,28 @@ https://metacpan.org/pod/Teng#itr-teng-search-table_name-search_condition-search
 コンテキストに応じて返る値が変わる。スカラーコンテキストならばTeng::Iteratorオブジェクトが、リストコンテキストならば行が返る。
 
 ```perl
+my $itr = $teng->search(
+    'user',# テーブル名
+    {# 検索条件(WHERE句)
+        id => [1, 2], 
+    },
+    {# オプション
+        order_by => 'id'
+    }
+);
+```
 
+## Teng#single
+
+Teng::Rowオブジェクトを1つ取得する
+
+```perl
+my $row = $teng->single(
+    'user',# テーブル名
+    {# 検索条件
+        id =>1, 
+    }, 
+);
 ```
 
 ## Teng#search_named

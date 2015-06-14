@@ -6,7 +6,7 @@ https://metacpan.org/pod/Teng
 
 https://metacpan.org/pod/Teng#teng-do-sql-option-bind_values
 
-```
+```perl
 # DBIのdo()メソッドを呼び出し、
 # エラーの際は出力を整形してdieする
 $teng->do(q{
@@ -18,7 +18,7 @@ $teng->do(q{
 
 https://metacpan.org/pod/Teng#row-teng-insert-table_name-row_data
 
-```
+```perl
 # データを登録する
 # 挿入した行のオブジェクト(Teng:Row)を返す
 my $row = $teng->insert(
@@ -41,6 +41,36 @@ Teng::Rowオブジェクトがいらない場合は、faste_insert()を用いる
 $last_insert_id = $teng->fast_insert($table_name, \%row_data);
 ```
 
+## Teng#search
+
+https://metacpan.org/pod/Teng#itr-teng-search-table_name-search_condition-search_attr
+
+コンテキストに応じて返る値が変わる。スカラーコンテキストならばTeng::Iteratorオブジェクトが、リストコンテキストならば行が返る。
+
+```perl
+
+```
+
+## Teng#search_named
+
+https://metacpan.org/pod/Teng#itr-teng-search_named-sql-bind_values-table_name
+
+```perl
+# SQL文を実行しTeng::Iteratorオブジェクトを返す
+my $iter = $teng->search_named(
+    # SQL文
+    q{
+        SELECT * FROM user WHERE (id IN :ids);
+    },
+    # :idsの値を以下の値で置き換える
+    {
+        ids => [1, 2, 3], 
+    }, 
+    # テーブル名
+    'user', 
+);
+```
+
 ## Teng::Row#get
 
 https://metacpan.org/pod/Teng::Row#row-get_columns
@@ -50,9 +80,20 @@ https://metacpan.org/pod/Teng::Row#row-get_columns
 p $row->get_columns;
 ```
 
+## Teng::Iterator#next
+
+https://metacpan.org/pod/Teng::Iterator#my-row-itr-next
+
+```perl
+# $ter->nextでTeng::Rowオブジェクトが返る
+while (my $row = $iter->next) {
+    p $row->get_columns;
+}
+```
+
 ## Teng::Schema::Loader
 
-```
+```perl
 # $dbhから現在のテーブル情報を動的に取得して
 # Teng用のSchemaを構築する
 # Tengを継承し、かつ名前空間を持ったインスタンスを生成する

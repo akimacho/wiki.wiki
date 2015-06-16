@@ -165,14 +165,57 @@ my $teng = Teng::Schema::Loader->load(
 
 # Example
 
-```perl
+```sql
+CREATE TABLE bookmark (
+    id      INTEGER PRIMARY KEY AUTOINCREMENT, 
+    url     TEXT NOT NULL
+);
 ```
 
 ```perl
+package MyApp::DB::Schema;
+use strict;
+use warnings;
+use utf8;
+use Teng::Schema::Declare;
+
+table {
+    name 'bookmark';
+    pk 'id';
+    columns qw/id url/;
+};
+
+1;
 ```
 
 ```perl
+package MyApp::DB;
+use strict;
+use warnings;
+use utf8;
 
+use parent qw/Teng/;
+
+__PACKAGE__->load_plugin(qw/Count/);
+__PACKAGE__->load_plugin(qw/Pager/);
+
+1;
+```
+
+```perl
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use MyApp::DB;
+my $db = MyApp::DB->new(
+  connect_info => ['dbi:SQLite:test.db', '', '',],
+  schema => MyApp::DB::Schema->instance,
+);
+$db->insert('bookmark' => {url => 'http://exmaple.com/'});
+my $iter = $db->search('bookmark' => {});
+while (my $row = $iter->next) {
+  # ...
+}
 ```
 
 参考

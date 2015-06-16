@@ -163,6 +163,18 @@ my $teng = Teng::Schema::Loader->load(
 );
 ```
 
+# Example
+
+```perl
+```
+
+```perl
+```
+
+```perl
+
+```
+
 参考
 
 http://gihyo.jp/dev/serial/01/perl-hackers-hub/003001

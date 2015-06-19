@@ -7,3 +7,38 @@
 ### 継承でのアクセス制御
 
 **アクセス制御は厳しくなる方向で制限される**
+
+### 継承におけるコンストラクタとデストラクタの呼び出し順序
+
+* コンストラクタ　スーパークラスから呼び出される
+* デストラクタ サブクラスから呼び出される
+
+### 継承におけるポインタ
+
+スーパークラスのさすポインタは，そのサブクラスも指すことができる．
+
+逆は無理．サブクラスはスーパークラスよりもポインタで指せる範囲が広いから．
+
+## 仮想関数
+
+```cpp
+class SuperClass {
+public:
+  virtual void f() {return 0;};
+};
+class SubClass : public Base {
+public:
+  virtual void f() {return 1;};
+};
+int main(void)
+{
+  SuperClass *superobj_p = new SuperClass;
+  SuperClass *subobj_p = new SubClass;
+  superobj_p->f();//=> 0
+  subobj_p->f();//=> 1
+  delete superobj_p;
+  delete subobj_p;
+  return 0;
+}
+```
+

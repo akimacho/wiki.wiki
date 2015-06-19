@@ -44,3 +44,25 @@ int main(void)
 }
 ```
 
+## 仮想関数と抽象クラス
+
+仮想関数を使ってJavaでいうインタフェースみたいなものが実現できる．
+
+```cpp
+// 図形クラス
+class Figure {
+public:
+  virtual double calcArea() = 0;// 純粋仮想関数
+};
+// 長方形クラス
+class Rectangle : public Figure {
+private:
+  double x;
+  double y;
+public:
+  // 純粋仮想クラスを実装する
+  virtual double calcArea() {
+    return x * y;
+  };
+}
+```

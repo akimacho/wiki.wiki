@@ -21,6 +21,8 @@
 
 ## 仮想関数
 
+ポリモーフィズムが実現できる
+
 ```cpp
 class SuperClass {
 public:

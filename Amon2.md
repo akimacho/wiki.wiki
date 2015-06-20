@@ -129,7 +129,7 @@ MyApp::Web::Requestのスーパークラスは、Amon2::Web::RequestとPlack::Re
 
 https://metacpan.org/pod/Amon2::Web::Request
 
-
+https://metacpan.org/pod/Plack::Request
 
 # 参考
 

@@ -44,6 +44,10 @@ MyApp::Web # Webアプリに特化したコンテキストオブジェクト
 
 コンテキストオブジェクトは、Amon2->context()で呼び出すことができる。
 
+リクエストのたびに、MyApp::Webのインスタンスを生成し、$Amon2::CONTEXTに渡す。
+
+http://amon.64p.org/components.html#myapp-load-config
+
 ## コンテキストクラスの継承関係
 
 MyAppはAmon2のサブクラス、MyApp::WebはMyAppとAmon2::Webのサブクラスである。

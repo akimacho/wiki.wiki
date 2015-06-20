@@ -131,6 +131,14 @@ https://metacpan.org/pod/Amon2::Web::Request
 
 https://metacpan.org/pod/Plack::Request
 
+## MyApp::Web::Response
+
+MyApp::Web::Responseのスーパークラスは、Amon2::Web::ResponseとPlack::Response。
+
+https://metacpan.org/pod/Amon2::Web::Response
+
+https://metacpan.org/pod/Plack::Response
+
 # 参考
 
 tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)

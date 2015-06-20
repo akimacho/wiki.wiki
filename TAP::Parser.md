@@ -1,1 +1,1 @@
-https://metacpan.org/search?q=TAP%3A%3AParser&size=50
+https://metacpan.org/pod/TAP::Parser

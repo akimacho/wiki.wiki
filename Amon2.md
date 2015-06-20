@@ -143,6 +143,10 @@ https://metacpan.org/pod/Amon2::Web::Response
 
 https://metacpan.org/pod/Plack::Response
 
+## メモ
+
+違うテンプレートエンジンを使いたかったら、create_viewのところを変更すればよい。
+
 # 参考
 
 tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)

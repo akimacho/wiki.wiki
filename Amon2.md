@@ -103,6 +103,34 @@ Tengを使って実現されている。
 
 https://metacpan.org/pod/Amon2::Trigger
 
+## Amon2::Web::Response
+
+MyApp::Webのdispatcher()で返すオブジェクトはAmon2::Web::Response
+
+スーパークラスはPlack::Response
+
+```perl
+use MyApp::Web::Dispatcher;
+sub dispatch {
+    return (MyApp::Web::Dispatcher->dispatch($_[0])
+        or die "response is not generated");
+}
+```
+
+$_[0]は、MyApp::Webである
+
+https://metacpan.org/pod/Amon2::Web::Response
+
+https://metacpan.org/pod/Plack::Response
+
+## MyApp::Web::Request
+
+MyApp::Web::Requestのスーパークラスは、Amon2::Web::RequestとPlack::Request。
+
+https://metacpan.org/pod/Amon2::Web::Request
+
+
+
 # 参考
 
 tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)

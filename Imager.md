@@ -17,13 +17,23 @@ https://metacpan.org/pod/Imager::ImageTypes#getwidth
 my ($w, $h) = ($img->getwidth, $img->getheight);
 ```
 
-## ピクセルの取得
+## ピクセル情報の取得
 
 https://metacpan.org/pod/Imager::Draw#getpixel
 
-```
+```perl
 my $pixel = $img->getpixel(x => $x, y => $y);
 my ($r, $g, $b, $a) = $pixel->rgba;
+```
+
+## ピクセル情報の書き込み
+
+https://metacpan.org/pod/Imager::Draw#setpixel
+
+$colorは、Imager::Colorのインスタンス。
+
+```perl
+$img->setpixel(x=>$x, y=>$y, color=>$color);
 ```
 
 ## 拡大・縮小
@@ -65,4 +75,3 @@ RGB値の平均値を取るのでもオーケー
 http://imager.perl.org/
 
 http://d.hatena.ne.jp/n80/20080415/1208265508
-

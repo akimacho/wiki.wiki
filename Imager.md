@@ -2,7 +2,7 @@
 
 https://metacpan.org/pod/Imager
 
-## 生成
+## インスタンスの生成
 
 ```perl
 my $img = Imager->new(file => $file)
@@ -30,11 +30,13 @@ my ($r, $g, $b, $a) = $pixel->rgba;
 
 https://metacpan.org/pod/Imager::Draw#setpixel
 
-$colorは、Imager::Colorのインスタンス。
-
 ```perl
 $img->setpixel(x=>$x, y=>$y, color=>$color);
 ```
+
+$colorは、Imager::Colorのインスタンス。
+
+https://metacpan.org/pod/Imager::Color
 
 ## 拡大・縮小
 

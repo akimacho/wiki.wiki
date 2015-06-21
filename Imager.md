@@ -51,9 +51,6 @@ my $scaled = $img->scale(
 
 http://imager.perl.org/docs/Imager/Cookbook.html#Convert_to_gray-scale
 
-# 参考
-
-http://d.hatena.ne.jp/n80/20080415/1208265508
 
 ```perl
 my $gray = $img->convert(
@@ -62,4 +59,10 @@ my $gray = $img->convert(
 ```
 
 RGB値の平均値を取るのでもオーケー
+
+# 参考
+
+http://imager.perl.org/
+
+http://d.hatena.ne.jp/n80/20080415/1208265508
 

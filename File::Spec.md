@@ -2,6 +2,8 @@
 
 OSのパス表現の差を吸収する。
 
+https://metacpan.org/pod/File::Spec
+
 ## catfile
 
 ```perl

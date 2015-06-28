@@ -57,3 +57,22 @@
 
 * 行に対する指定条件 -> WHERE句
 * グループに対する指定条件 -> HAVING句
+
+### 外部キー
+
+親テーブル
+
+```sql
+CREATE TABLE Parent(
+  hoge TEXT PRIMARY KEY
+) ENGINE=InnoDB;
+```
+
+```sql
+CREATE TABLE child (
+  foo TEXT
+    FOREIGN KEY (foo) REFERENCES Parent(hoge)
+);
+```
+
+参考: http://www.dbonline.jp/mysql/table/index11.html

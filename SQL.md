@@ -70,8 +70,8 @@ CREATE TABLE Parent(
 
 ```sql
 CREATE TABLE child (
-  foo TEXT
-    FOREIGN KEY (foo) REFERENCES Parent(hoge)
+  foo TEXT, 
+  FOREIGN KEY (foo) REFERENCES Parent(hoge)
 );
 ```
 

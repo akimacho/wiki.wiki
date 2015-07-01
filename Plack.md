@@ -2,6 +2,8 @@
 
 https://metacpan.org/pod/Plack
 
+> PSGIの最大のメリットは、一度PSGIに対応すれば、FastCGI、CGIといったWebサーバ固有の環境の差異といった問題に対応する必要がなくなるということです。
+
 # plackup
 
 1. PLACK_SERVER その値

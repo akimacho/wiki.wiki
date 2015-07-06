@@ -10,9 +10,9 @@ http://www.buildinsider.net/web/jqueryref
 
 1. HTMLを用意する
 1. jQueryを読み込む
-1. イベントのキャッチとキャンセル
+1. イベントをキャッチ・キャンセルする
 1. イベントの発生元から操作対象の要素を特定する
-1. 対象要素の操作
+1. 対象要素を操作する
 1. コードをプログイン化する
 
 ## 既存の環境に影響を与えない
@@ -100,6 +100,7 @@ $('[src="http://example.com/"]');
 1. unbind()
 1. off()
 1. trigger()
+1. preventDefault()
 
 ## エフェクト
 

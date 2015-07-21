@@ -1,4 +1,4 @@
-# DBMS
+# DB操作系関数
 
 ## mysql_query($sql)
 
@@ -22,6 +22,18 @@ $result = mysql_query($sql);
 ## session_start()
 
 セッションを開始する
+
+## session_destory()
+
+セッションを終了（破壊）する
+
+```php
+<?php
+	session_start();// セッションを開始する
+	session_destroy();// セッションを終了する
+	header("Location: index.html");// index.htmlにリダイレクトする
+?>
+```
 
 ## セッションの取得・設定
 

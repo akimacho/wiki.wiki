@@ -15,7 +15,14 @@ $result = mysql_query($sql);
 
 ## mysql_fetch_assoc()
 
-？？？
+ハッシュ（連想配列，レコード）として結果の行を取得する
+
+```php
+$result = mysql_query($sql);
+$tmp=mysql_fetch_assoc($result);
+```
+
+http://php.net/manual/ja/function.mysql-fetch-assoc.php
 
 # セッション
 

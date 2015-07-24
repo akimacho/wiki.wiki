@@ -71,7 +71,7 @@ public:
 
 汎用的な関数とクラスの記述が可能になる．1つのコードで様々なデータ型に対応できる．
 
-```
+```cpp
 // 汎用関数の定義
 template<class T>
 T abs(T v)
@@ -81,4 +81,16 @@ T abs(T v)
 // 汎用関数の呼出し
 abs<int>(-7);//=> 7
 abs<double>(-7.7);//=> 7.7
+// 汎用関数呼出しの省略形
+abs(-7.7);//=> 7.7
+```
+
+```cpp
+// 汎用クラスの定義
+template <calss type>
+class class_name {
+  // ...
+};
+// 汎用クラスのインスタンス生成
+class_name<type> object;
 ```

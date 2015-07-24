@@ -71,6 +71,8 @@ public:
 
 汎用的な関数とクラスの記述が可能になる．1つのコードで様々なデータ型に対応できる．
 
+## 汎用関数
+
 ```cpp
 // 汎用関数の定義
 template<class T>
@@ -85,6 +87,8 @@ abs<double>(-7.7);//=> 7.7
 abs(-7.7);//=> 7.7
 ```
 
+## 汎用クラス
+
 ```cpp
 // 汎用クラスの定義
 template <calss type>
@@ -94,3 +98,37 @@ class class_name {
 // 汎用クラスのインスタンス生成
 class_name<type> object;
 ```
+
+```cpp
+template<class X>
+class MyStack {
+private:
+X *stack;
+int index;
+int size;
+public:
+// ...
+};
+```
+
+# STL(Standard Template Library)
+
+テンプレート機能を利用して実装されたC++の標準ライブラリ
+
+* コンテナ
+* アルゴリズム
+* イテレータ
+
+## vector
+
+可変長配列
+
+## list
+
+双方向線形リスト
+
+## map
+
+連想配列（ハッシュ）
+
+# String

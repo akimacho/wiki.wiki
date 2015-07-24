@@ -123,12 +123,20 @@ public:
 
 可変長配列
 
+http://vivi.dyndns.org/tech/cpp/vector.html
+
 ## list
 
 双方向線形リスト
 
+http://vivi.dyndns.org/tech/cpp/list.html
+
 ## map
 
 連想配列（ハッシュ）
+
+http://vivi.dyndns.org/tech/cpp/map.html
+
+---
 
 # String

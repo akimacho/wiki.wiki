@@ -144,3 +144,5 @@ http://vivi.dyndns.org/tech/cpp/map.html
 ---
 
 # String
+
+http://vivi.dyndns.org/tech/cpp/string.html

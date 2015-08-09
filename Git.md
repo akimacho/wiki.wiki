@@ -1,4 +1,6 @@
+# リモートリポジトリの作成
 
+[Gitリモートリポジトリの作り方 - Qiita](http://qiita.com/nekogeruge_987/items/326ba157d5552f0076be)
 
 # 参考
 

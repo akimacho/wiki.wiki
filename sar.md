@@ -1,5 +1,9 @@
 システムリソースの管理
 
+# sysstatの導入
+
+http://www.server-world.info/query?os=CentOS_6&p=sysstat
+
 # システム稼働情報の収集
 
 CPU使用状況を確認する

@@ -1,6 +1,11 @@
 # リモートリポジトリの作成
 
-[Gitリモートリポジトリの作り方 - Qiita](http://qiita.com/nekogeruge_987/items/326ba157d5552f0076be)
+* [Gitリモートリポジトリの作り方 - Qiita](http://qiita.com/nekogeruge_987/items/326ba157d5552f0076be)
+
+# non-fast-forwardの解消
+
+* http://linux.keicode.com/prog/git-resolve-non-fast-forward-push-problem.php
+* http://www.d-wood.com/blog/2014/04/08_5998.html
 
 # 参考
 

@@ -77,6 +77,10 @@ target     prot opt source               destination
 COMMIT
 ```
 
+## /etc/services
+
+接続を許可するサービス名と特定のTCPポート番号が書かれている。
+
 # 参考
 
 * [iptablesの設定方法](https://help.sakura.ad.jp/app/answers/detail/a_id/2423)

@@ -19,7 +19,7 @@ p.331
 
 `/etc/sysconfig/iptables`
 
-`-j`オプションで`ACCEPT`あるいは`REJECT`を指定する
+`-j`オプションで**ACCEPT**あるいは**REJECT**を指定する
 
 `-A INPUT -m state ESTABLISHED,RELATED -j ACCEPT`
 

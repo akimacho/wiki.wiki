@@ -19,23 +19,19 @@ p.331
 
 `/etc/sysconfig/iptables`
 
+
+
 `-j`オプションで**ACCEPT**あるいは**REJECT**を指定する
 
-`-A INPUT -m state ESTABLISHED,RELATED -j ACCEPT`
-
-`-A INPUT -p icmp -j ACCEPT`
-
-`-A INPUT -i lo -j ACCEPT`
-
-`-A INPUT -m state --state NEW -m tcp --dport 22 -j ACCEPT`
-
-`-A INPUT -m state --state NEW -m tcp --dport 80 -j ACCEPT`
-
-`-A INPUT -m state --state NEW -m tcp --dport 445 -j ACCEPT`
-
-`-A INPUT -j REJECT --reject-with icmp-host-prohibited`
-
-``
+```
+-A INPUT -m state ESTABLISHED,RELATED -j ACCEPT
+-A INPUT -p icmp -j ACCEPT
+-A INPUT -i lo -j ACCEPT
+-A INPUT -m state --state NEW -m tcp --dport 22 -j ACCEPT
+-A INPUT -m state --state NEW -m tcp --dport 80 -j ACCEPT
+-A INPUT -m state --state NEW -m tcp --dport 445 -j ACCEPT
+-A INPUT -j REJECT --reject-with icmp-host-prohibited
+```
 
 ## ネットワークソケットの確認
 

@@ -44,6 +44,8 @@ CPU使用状況を確認する
 
 [サーバが重い時、sar(sysstat)で簡易なボトルネック特定 - Qiita](http://qiita.com/kidach1/items/07637a5baa0da7d52e6a)
 
+[システム稼働データ収集スクリプト - Linux at IBM](http://www-06.ibm.com/jp/linux/tech/doc/attachments/00401e6c_perflog_tool_v2_5a.pdf)
+
 # 参考
 
 * https://gist.github.com/mbbx6spp/1429161

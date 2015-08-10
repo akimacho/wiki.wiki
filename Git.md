@@ -4,8 +4,8 @@
 
 # non-fast-forwardの解消
 
-* http://linux.keicode.com/prog/git-resolve-non-fast-forward-push-problem.php
-* http://www.d-wood.com/blog/2014/04/08_5998.html
+* [Non-Fast-Forward Push の解決](http://linux.keicode.com/prog/git-resolve-non-fast-forward-push-problem.php)
+* [git push が non-fast-forward で reject された場合の対処](http://www.d-wood.com/blog/2014/04/08_5998.html)
 
 # 参考
 

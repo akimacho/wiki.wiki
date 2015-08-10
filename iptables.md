@@ -10,6 +10,8 @@ Chain OUTPUT (policy ACCEPT)
 target     prot opt source               destination
 ```
 
+## iptablesの設定
+
 ```
 *filter
 :INPUT    DROP    [0:0]

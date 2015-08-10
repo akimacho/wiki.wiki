@@ -31,3 +31,21 @@ $ chkconfig --list
 # service hoge start
 # service hoge stop
 ```
+
+## サービスの再起動
+
+```
+# service hoge restart
+```
+
+## サービスの状態確認
+
+```
+# service hoge status
+```
+
+## サービスの設定ファイルの再読み込み
+
+```
+# service hoge reload
+```

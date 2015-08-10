@@ -10,6 +10,17 @@ p.331
 |:-:|:-:|
 |接続先サーバを指定する|デーモンプロセスを指定する|
 
+```
+$ iptables -L
+Chain INPUT (policy ACCEPT)
+target     prot opt source               destination
+
+Chain FORWARD (policy ACCEPT)
+target     prot opt source               destination
+
+Chain OUTPUT (policy ACCEPT)
+target     prot opt source               destination
+```
 ## iptablesの設定ファイル
 
 `/etc/sysconfig/iptables`
@@ -42,18 +53,6 @@ p.331
 /* 上で指定された以外のポート番号がしてされたパケットは、以下の条件に照合する */
 /* "-j REJECT"が指定されているので、破棄される */
 -A INPUT -j REJECT --reject-with icmp-host-prohibited
-```
-
-```
-$ iptables -L
-Chain INPUT (policy ACCEPT)
-target     prot opt source               destination
-
-Chain FORWARD (policy ACCEPT)
-target     prot opt source               destination
-
-Chain OUTPUT (policy ACCEPT)
-target     prot opt source               destination
 ```
 
 ## iptablesの設定

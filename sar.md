@@ -9,32 +9,37 @@ http://www.server-world.info/query?os=CentOS_6&p=sysstat
 CPU使用状況を確認する
 
 ```
-# sar -u -f /var
+# sar -u -f /var/log/sa/saXX
 ```
 
 メモリ使用状況を確認する
 
 ```
+# sar -r -f /var/log/sa/saXX
 ```
 
 ディスクI/Oの状況を確認する
 
 ```
+# sar -b -f /var/log/sa/saXX
 ```
 
 スワップイン・スワップアウトの発生状況を確認する
 
 ```
+# sar -w -f /var/log/sa/saXX
 ```
 
 ネットワークパケット送受信の状況を確認する
 
 ```
+# sar -n DEV -f /var/log/sa/saXX
 ```
 
 すべてのデータを確認する
 
 ```
+# sar -A -f /var/log/sa/saXX
 ```
 
 [サーバが重い時、sar(sysstat)で簡易なボトルネック特定 - Qiita](http://qiita.com/kidach1/items/07637a5baa0da7d52e6a)

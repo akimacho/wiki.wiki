@@ -124,5 +124,12 @@ $('[src="http://example.com/"]');
 1. each()
 1. extend()
 
+---
+
+### send()
+
+フォームで送信された時に呼び出される。バリデーションに使える
+
+https://api.jquery.com/submit/
 
 

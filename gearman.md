@@ -1,3 +1,5 @@
+http://www.slideshare.net/andy.sh/gearman-and-perl
+http://techblog.karupas.org/entry/2014/07/31/220051
 http://hirobanex.net/article/2012/03/1332719670
 http://d.hatena.ne.jp/koba04/20110115/1295023838
 https://metacpan.org/pod/Gearman::Server

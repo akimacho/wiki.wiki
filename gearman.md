@@ -2,4 +2,5 @@ https://metacpan.org/pod/Gearman::Server
 https://metacpan.org/pod/gearmand
 https://metacpan.org/pod/Gearman::Client
 https://metacpan.org/pod/Gearman::Worker
+https://metacpan.org/pod/Gearman::Task
 https://metacpan.org/pod/Gearman::Client::Async

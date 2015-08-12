@@ -1,3 +1,4 @@
+http://hirobanex.net/article/2012/03/1332719670
 https://metacpan.org/pod/Gearman::Server
 https://metacpan.org/pod/gearmand
 https://metacpan.org/pod/Gearman::Client

@@ -1,3 +1,9 @@
+## 列挙型
+
+## クラス
+
+## 構造体
+
 # 参考文献
 
 * [Swift - Overview](https://developer.apple.com/swift/)
@@ -10,11 +16,5 @@
 * [7 Best Free Swift Tutorials for Apple’s Newest Language](http://www.skilledup.com/articles/6-best-free-swift-tutorials-programming-new-language)
 * [Swift Tutorials - http://jamesonquave.com/](http://jamesonquave.com/blog/tutorials/)
 * [Swift Tutorial: Building an iOS application](https://www.airpair.com/swift/building-swift-app-tutorial)
-* [Swift日本語チュートリアル](http://xavier.hateblo.jp/entry/2014/06/12/223346)
-
-## 列挙型
-
-## クラス
-
-## 構造体
-
+* [Swift日本語チュートリアル ~ 前編](http://xavier.hateblo.jp/entry/2014/06/12/223346)
+* [Swift日本語チュートリアル ~ 後編](http://xavier.hateblo.jp/entry/2014/06/14/201418)

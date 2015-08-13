@@ -569,7 +569,7 @@ $R2: String = "Good evening, Anna!"
 
 ### in-out引数
 
-仮引数に`inout`を柄することで、**call-by-value-result**が可能になる。
+仮引数に`inout`を付加することで、**call-by-value-result**が可能になる。なお、実引数には`&`を付加する。
 
 ```swift
 // bubbleSort

@@ -72,6 +72,17 @@ nature_constants["the answer to the ultimate question of life, the universe, and
 $R0: Double? = 42
 ```
 
+辞書の列挙には、`for (key, value) in dict { ... }`を用います。
+
+```swift
+for (name, number) in nature_constants {
+  println("\(name) : \(number)")
+}
+the answer to the ultimate question of life, the universe, and everything : 42.0
+e : 2.71
+pi : 3.14
+```
+
 ## 列挙型
 
 

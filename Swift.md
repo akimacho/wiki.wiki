@@ -48,6 +48,100 @@ let greeting:String = "Hello, \(name)!"
 greeting: String = "Hello, John!"
 ```
 
+## 配列
+
+```swift
+// String型配列を宣言する
+var arrayOfStrings : [String]
+repl.swift:15:1: error: variables currently must have an initial value when entered at the top level of the REPL
+// 初期化は必須とのこと
+var arrayOfLangs : [String] = ["c", "perl", "swift", "ocaml"]
+// array.countで要素数を取得することができる
+arrayOfLangs.count
+$R0: Int = 4
+arrayOfLangs: [String] = 4 values {
+  [0] = "c"
+  [1] = "perl"
+  [2] = "swift"
+  [3] = "ocaml"
+}
+var arrayOfLangs_v2 : [String] = ["c++", "ruby", "python", "haskell", "lisp"]
+arrayOfLangs_v2: [String] = 5 values {
+  [0] = "c++"
+  [1] = "ruby"
+  [2] = "python"
+  [3] = "haskell"
+  [4] = "lisp"
+}
+// 要素の参照
+arrayOfLangs[2]
+$R2: String = "swift"
+// 要素の追加
+arrayOfLangs.append("golang")
+$R3: [String] = 5 values {
+  [0] = "c"
+  [1] = "perl"
+  [2] = "swift"
+  [3] = "ocaml"
+  [4] = "golang"
+}
+// 配列の結合
+arrayOfLangs + arrayOfLangs_v2
+$R4: [String] = 10 values {
+  [0] = "c"
+  [1] = "perl"
+  [2] = "swift"
+  [3] = "ocaml"
+  [4] = "golang"
+  [5] = "c++"
+  [6] = "ruby"
+  [7] = "python"
+  [8] = "haskell"
+  [9] = "lisp"
+}
+```
+
+```swift
+// Int型の空の配列を宣言する
+var arrayOfInts = [Int]()
+arrayOfInts: [Int] = 0 values
+// array.isEmptyで配列が空か否か調べることができる。
+arrayOfInts.isEmpty
+$R5: Bool = true
+// 配列リテラル
+[1, 1, 2, 3, 5]
+$R1: [Int] = 5 values {
+  [0] = 1
+  [1] = 1
+  [2] = 2
+  [3] = 3
+  [4] = 5
+}
+```
+
+```swift
+var AAAarray = [String](count: 7, repeatedValue: "AAA")
+AAAarray: [String] = 7 values {
+  [0] = "AAA"
+  [1] = "AAA"
+  [2] = "AAA"
+  [3] = "AAA"
+  [4] = "AAA"
+  [5] = "AAA"
+  [6] = "AAA"
+}
+AAAarray[0...6]
+$R8: ArraySlice<String> = 7 values {
+  [0] = "AAA"
+  [1] = "AAA"
+  [2] = "AAA"
+  [3] = "AAA"
+  [4] = "AAA"
+  [5] = "AAA"
+  [6] = "AAA"
+}
+```
+
 ## 辞書・連想配列・ハッシュ・レコード
 
 ```swift
@@ -83,6 +177,19 @@ e : 2.71
 pi : 3.14
 ```
 
+空の辞書を宣言する場合は、型を明示する。
+
+```swift
+var null_dictionary : [String : String] = [:]
+null_dictionary: [String : String] = 0 key/value pairs
+
+var null_dictionary = [:]
+repl.swift:1:23: error: '_' is not convertible to 'DictionaryLiteralConvertible'
+var null_dictionary = [:]
+                      ^~~
+repl.swift:1:23: error: type of expression is ambiguous without more context
+var null_dictionary = [:]
+```
 ## 列挙型
 
 

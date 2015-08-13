@@ -348,7 +348,32 @@ $R1: String = "Good bye, Mothra!"
 
 ### 関数のネスト
 
+関数の中で関数を定義することができる。
 
+```swift
+func greet(var name: String, hour: Int) -> String {
+    if name == "Godzilla" {
+        name = "Mothra"
+    }
+    func checkGreetMsg(hour: Int) -> String {
+        if 4 <= hour && hour < 12 {
+            return "Good morning"
+        } else if 12 <= hour && hour < 20 {
+            return "Good afternoon"
+        } else if 20 <= hour && hour <= 24
+            || 0 <= hour && hour < 4 {
+                return "Good evening"
+        } else {
+            return "Good bye"
+        }
+    }
+    let greetMsg = checkGreetMsg(hour)
+    return greetMsg + ", \(name)"
+}
+
+greet("John", 18)
+greet("Anna", 0)
+```
 
 ## 型エイリアス
 

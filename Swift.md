@@ -563,9 +563,63 @@ repl.swift:15:6: error: missing argument label 'name:' in call
 greet("Anna", 23)
      ^
       name:
+greet(name: "Anna", 23)
+$R2: String = "Good evening, Anna!"
 ```
 
 ### in-out引数
+
+仮引数に`inout`を柄することで、**call-by-value-result**が可能になる。
+
+```swift
+// bubbleSort
+// バブルソートによりInt型配列を昇順に整列する
+// [Int] -> ()
+func bubbleSort(inout arr: [Int]) {
+    func swap(inout x: Int, inout y: Int) {
+        let tmp = x
+        x = y
+        y = tmp
+    }
+    let size: Int = arr.count
+    for var i = 0; i < size - 1; i++ {
+        for var j = size - 1; j > i; j-- {
+            if arr[j - 1] > arr[j] {
+                swap(&arr[j - 1], &arr[j])
+            }
+        }
+    }
+}
+bubbleSort
+$R0: inout [Int] -> () = ($__lldb_expr2`__lldb_expr_1.bubbleSort (inout Swift.Array<Swift.Int>) -> () at repl.swift:1)
+var myArr: [Int] = [9, 4, 6, 2, 1, 8, 0, 3, 7, 5]
+myArr: [Int] = 10 values {
+  [0] = 9
+  [1] = 4
+  [2] = 6
+  [3] = 2
+  [4] = 1
+  [5] = 8
+  [6] = 0
+  [7] = 3
+  [8] = 7
+  [9] = 5
+}
+bubbleSort(&myArr)
+myArr
+$R1: [Int] = 10 values {
+  [0] = 0
+  [1] = 1
+  [2] = 2
+  [3] = 3
+  [4] = 4
+  [5] = 5
+  [6] = 6
+  [7] = 7
+  [8] = 8
+  [9] = 9
+}
+```
 
 ### クロージャ
 

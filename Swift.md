@@ -6,6 +6,11 @@
 * [The Swift Programming Language](https://developer.apple.com/library/prerelease/ios/documentation/Swift/Conceptual/Swift_Programming_Language/index.html#//apple_ref/doc/uid/TP40014097-CH3-ID0)
 * [Swift Standard Library Reference](https://developer.apple.com/library/prerelease/ios/documentation/General/Reference/SwiftStandardLibraryReference/index.html#//apple_ref/doc/uid/TP40014608)
 * [Start Developing iOS Apps](https://developer.apple.com/library/prerelease/ios/referencelibrary/GettingStarted/DevelopiOSAppsSwift/)
+* [LearnSwift.tips](http://www.learnswift.tips/)
+* [7 Best Free Swift Tutorials for Apple’s Newest Language](http://www.skilledup.com/articles/6-best-free-swift-tutorials-programming-new-language)
+* [Swift Tutorials - http://jamesonquave.com/](http://jamesonquave.com/blog/tutorials/)
+* [Swift Tutorial: Building an iOS application](https://www.airpair.com/swift/building-swift-app-tutorial)
+* [Swift日本語チュートリアル](http://xavier.hateblo.jp/entry/2014/06/12/223346)
 
 ## 列挙型
 

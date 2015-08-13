@@ -325,7 +325,7 @@ $R2: String = "Good afternoon, Amy!"
 関数の引数はデフォルトでは定数なので、関数内で値を変更する場合は仮引数の宣言時に`var`を付加する。
 
 ```swift
-func greet(name: String, hour: Int) -> String {
+func greet(var name: String, hour: Int) -> String {
   if name == "Godzilla" {
     name = "Mothra"
   }
@@ -345,6 +345,10 @@ $R0: (String, Int) -> String = ($__lldb_expr3`__lldb_expr_2.greet (Swift.String,
 greet("Godzilla", -1)
 $R1: String = "Good bye, Mothra!"
 ```
+
+### 関数のネスト
+
+
 
 ## 型エイリアス
 

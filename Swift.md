@@ -717,7 +717,61 @@ typealias new_type = old_type
 
 共通する値の共通の型を定義する。列挙型は第一級の型。
 
-
+```swift
+// Janken
+// じゃんけんを表す列挙型
+enum Janken {
+    case Paper
+    case Rock
+    case Scissors
+}
+let jjj: Janken = Janken.Scissors
+jjj: Janken = Scissors
+// toWinJanken
+// 与えられたアイテムに対して勝つアイテムを返す
+// Janken -> janken?
+func toWinJanken(j: Janken) -> Janken? {
+    switch j {
+    case .Paper:    return Janken.Scissors
+    case .Rock:     return Janken.Paper
+    case .Scissors: return Janken.Rock
+    default:        return nil
+    }
+}
+Janken -> Janken? = ($__lldb_expr36`__lldb_expr_35.toWinJanken (__lldb_expr_22.Janken) -> Swift.Optional<__lldb_expr_22.Janken> at repl.swift:33)
+toWinJanken(jjj)
+$R7: Janken? = Rock
+// isDraw
+// 与えられた２つの手に対して、あいこか否かの判定する
+// Janken -> Janken -> Bool
+func isDraw(j1: Janken, j2: Janken) -> Bool {
+    return j1 == j2
+}
+$R0: (Janken, Janken) -> Bool = ($__lldb_expr7`__lldb_expr_6.isDraw (__lldb_expr_2.Janken, __lldb_expr_2.Janken) -> Swift.Bool at repl.swift:14)
+// Result
+// 勝敗を表す列挙型
+enum Result {
+    case Win
+    case Lose
+    case Draw
+}
+// jankenBattle
+// 与えられた2つの手に対して、勝敗を判定する
+// Janken -> Janken -> Result
+func jankenBattle(myHand: Janken, enemy: Janken) -> Result {
+    if toWinJanken(enemy) == myHand {
+        return Result.Win
+    } else if isDraw(myHand, enemy) {
+        return Result.Draw
+    } else {
+        return Result.Lose
+    }
+}
+toWinJanken
+$R0: Janken -> Janken? = ($__lldb_expr2`__lldb_expr_1.toWinJanken (__lldb_expr_1.Janken) -> Swift.Optional<__lldb_expr_1.Janken> at repl.swift:19)
+jankenBattle(Janken.Rock, Janken.Scissors)
+$R1: Result = Win
+```
 
 ---
 

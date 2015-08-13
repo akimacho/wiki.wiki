@@ -788,6 +788,8 @@ $R1: Result = Win
 
 [Swift - Wikipedia](https://ja.wikipedia.org/wiki/Swift_(%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E8%A8%80%E8%AA%9E)#.E3.82.AF.E3.83.A9.E3.82.B9.E3.81.A8.E6.A7.8B.E9.80.A0.E4.BD.93_.2Fclass_struct)
 
+PerlのMo(u|o)seにおけるlazy_buildっぽいのがあって便利そうだ
+
 ```swift
 class calssName {
   // implementations ...

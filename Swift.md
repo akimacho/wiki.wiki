@@ -80,7 +80,7 @@ for i in 1...50 {
 
 ### while
 
-```
+```swift
 // while statement
 var i:Int = 1;
 while i <= 50 {
@@ -491,7 +491,48 @@ greet("John", 18)
 greet("Anna", 0)
 ```
 
+### 外部引数名
+
+Perlのハッシュリファレンス渡しみたいなのが可能になる。関数に引数を渡す際に、順序に依存しなくなるので便利。
+
+```swift
+func greet(#name: String, #hour: Int) -> String {
+    if 4 <= hour && hour < 12 {
+        return "Good morning, \(name)!"
+    } else if 12 <= hour && hour < 20 {
+        return "Good afternoon, \(name)!"
+    } else if 20 <= hour && hour <= 24
+        || 0 <= hour && hour < 4 {
+            return "Good evening, \(name)!"
+    } else {
+        return "Good bye, \(name)!"
+    }
+}
+greet(name: "John", hour: 18)
+$R0: String = "Good afternoon, John!"
+```
+
 ### 可変長引数
+
+
+
+```swift
+// minInt : 最小値を探索する
+// Int -> Int ... -> Int
+func minInt(first: Int, rest: Int...) -> Int {
+    var min = first
+    // restは配列として扱われる
+    for num in rest {
+        if num < min {
+            min = num
+        }
+    }
+    return min
+}
+$R0: (Int, Int...) -> Int = ($__lldb_expr4`__lldb_expr_3.minInt (Swift.Int, Swift.Array<Swift.Int>...) -> Swift.Int at repl.swift:1)
+minInt(7, 3, 5, 9, 2)
+$R1: Int = 2
+```
 
 ### デフォルト引数
 

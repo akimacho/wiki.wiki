@@ -491,9 +491,10 @@ greet("John", 18)
 greet("Anna", 0)
 ```
 
-### 外部引数名
+### 外部引数名・名前付き引数
 
-Perlのハッシュリファレンス渡しみたいなのが可能になる。関数に引数を渡す際に、順序に依存しなくなるので便利。
+Perlのハッシュリファレンス渡しみたいなのが可能になる。
+関数に引数を渡す際に、順序に依存しなくなるので便利。
 
 ```swift
 func greet(#name: String, #hour: Int) -> String {
@@ -514,7 +515,7 @@ $R0: String = "Good afternoon, John!"
 
 ### 可変長引数
 
-
+引数を`(type1, type2...)`のようにする。`type2...`の部分は配列となる。
 
 ```swift
 // minInt : 最小値を探索する
@@ -535,6 +536,34 @@ $R1: Int = 2
 ```
 
 ### デフォルト引数
+
+```swift
+func greet(name: String = "John", hour: Int) -> String {
+    if 4 <= hour && hour < 12 {
+        return "Good morning, \(name)!"
+    } else if 12 <= hour && hour < 20 {
+        return "Good afternoon, \(name)!"
+    } else if 20 <= hour && hour <= 24
+        || 0 <= hour && hour < 4 {
+            return "Good evening, \(name)!"
+    } else {
+        return "Good bye, \(name)!"
+    }
+}
+$R0: (name: String, Int) -> String = ($__lldb_expr2`__lldb_expr_1.greet (name : Swift.String, Swift.Int) -> Swift.String at repl.swift:1)
+greet(23)
+$R1: String = "Good evening, John!"
+// デフォルト引数は、自動的に名前付き引数になる
+greet(name: "Anna", 23)
+$R2: String = "Good evening, Anna!"
+// 変数名を指定しないと...
+greet("Anna", 23)
+// 引数のラベルを見つかりません
+repl.swift:15:6: error: missing argument label 'name:' in call
+greet("Anna", 23)
+     ^
+      name:
+```
 
 ### in-out引数
 

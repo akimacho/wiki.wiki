@@ -3,10 +3,12 @@
 `println()`
 
 ```swift
-println("Hello, world!");
+println("Hello, world!")
 ```
 
 ## コメント
+
+CおよびC++と同じようにコメントができます。
 
 ```swift
 /* C style */
@@ -14,6 +16,8 @@ println("Hello, world!");
 ```
 
 ## 変数宣言
+
+型名を省略することができます。
 
 ```swift
 // 型を明示する
@@ -42,6 +46,30 @@ let name:String = "John"
 name: String = "John"
 let greeting:String = "Hello, \(name)!"
 greeting: String = "Hello, John!"
+```
+
+## 辞書・連想配列・ハッシュ・レコード
+
+```swift
+var nature_constants : Dictionary = [
+  "pi" : 3.14, 
+  "e"  : 2.71
+]
+nature_constants: [String : Double] = 2 key/value pairs {
+  [0] = {
+    key = "e"
+    value = 2.71
+  }
+  [1] = {
+    key = "pi"
+    value = 3.1400000000000001
+  }
+}
+nature_constants["pi"]
+$R1: Double? = 3.1400000000000001
+nature_constants["the answer to the ultimate question of life, the universe, and everything"] = 42
+nature_constants["the answer to the ultimate question of life, the universe, and everything"]
+$R0: Double? = 42
 ```
 
 ## 列挙型

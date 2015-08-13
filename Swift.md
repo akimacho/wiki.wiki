@@ -287,8 +287,32 @@ repl.swift:22:1: error: 'String' does not have a member named '1'
 
 `argument_types -> types_of_return_value`で表される。
 
-```swift
+関数の定義は、`func`を用いる。
 
+```swift
+func greet(name: String, hour: Int) -> String {
+  if 4 <= hour && hour < 12 {
+    return "Good morning, \(name)!"
+  } else if 12 <= hour && hour < 20 {
+    return "Good afternoon, \(name)!"
+  } else if 20 <= hour && hour <= 24
+         || 0 <= hour && hour < 4 {
+    return "Good evening, \(name)!"
+  } else {
+    return "Good bye, \(name)!"
+  }
+}
+$R0: (String, Int) -> String = ($__lldb_expr2`__lldb_expr_1.greet (Swift.String, Swift.Int) -> Swift.String at repl.swift:1)
+greet("John", 7)
+$R0: String = "Good morning, John!"
+greet("Anna", 12)
+$R1: String = "Good afternoon, Anna!"
+greet("Ken", 20)
+$R2: String = "Good evening, Ken!"
+greet("Aki", 3)
+$R0: String = "Good evening, Aki!"
+greet("Gozilla", -1)
+$R1: String = "Good bye, Gozilla!"
 ```
 
 ## 型エイリアス

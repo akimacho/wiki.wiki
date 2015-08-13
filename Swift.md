@@ -383,6 +383,23 @@ foo.1
 repl.swift:22:1: error: 'String' does not have a member named '1'
 ```
 
+## Optional型
+
+変数および定数にnilを代入することが禁止されている。nilを代入可能にしたい場合は、Optionnal型を用いる。
+
+```swift
+var msg: String  = nil
+repl.swift:16:19: error: type 'String' does not conform to protocol 'NilLiteralConvertible'
+// String型は、'NilLiteralConvertible'プロトコルに従いません
+var msg: String = nil
+                  ^
+var msg: String? = nil
+msg: String? = nil
+// or
+var msg: Optional<String> = nil
+msg: String? = nil
+```
+
 ## 関数型
 
 `argument_types -> types_of_return_value`で表される。

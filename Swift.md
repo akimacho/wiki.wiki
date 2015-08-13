@@ -231,12 +231,75 @@ var null_dictionary = [:]
 
 ## 複合型
 
-* 名前付き型(named type) ... 
-* 複合型(compond type) ... 
+* 名前付き型(named type) ... クラス、構造体、プロトコル
+* 複合型(compond type) ... タプル型、関数型
+
+## タプル型
+
+`(type1, type2, ...)`の形式で定義する。
+
+```swift
+let errorStatus: (Int, String) = (404, "Not Found")
+// or
+let errorStatus : (404, "Not Found")
+errorStatus: (Int, String) = {
+  0 = 404
+  1 = "Not Found"
+}
+```
+
+タプルの分解
+
+`_`で値を無視することができる。
+
+```swift
+let (code, msg) = errorStatus
+code: Int = 404
+msg: String = "Not Found"
+```
+
+タプルの各要素に名前をつけることができる。
+
+```swift
+let okStatus = (code: 200, message: "OK")
+okStatus: (code: Int, message: String) = {
+  code = 200
+  message = "OK"
+}
+okStatus.code
+$R5: Int = 200
+// or
+okStatus.0
+$R7: Int = 200
+```
+
+変数および定数は1個以上の要素を持つタプルと考えられる。
+
+```swift
+let foo = "I'm foo"
+foo.0
+$R8: String = "I'm foo"
+foo.1
+repl.swift:22:1: error: 'String' does not have a member named '1'
+```
+
+## 関数型
+
+`argument_types -> types_of_return_value`で表される。
+
+```swift
+
+```
+
+## 型エイリアス
+
+`typealias`により別名の型を定義することができる。
+
+```swift
+typealias new_type = old_type
+```
 
 ## 列挙型
-
-
 
 ## クラス
 

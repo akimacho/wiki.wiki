@@ -370,10 +370,19 @@ func greet(var name: String, hour: Int) -> String {
     let greetMsg = checkGreetMsg(hour)
     return greetMsg + ", \(name)"
 }
-
 greet("John", 18)
 greet("Anna", 0)
 ```
+
+### 可変長引数
+
+### デフォルト引数
+
+### in-out引数
+
+### クロージャ
+
+---
 
 ## 型エイリアス
 
@@ -383,11 +392,17 @@ greet("Anna", 0)
 typealias new_type = old_type
 ```
 
+---
+
 ## 列挙型
+
+---
 
 ## クラス
 
 ## 構造体
+
+---
 
 # 参考文献
 

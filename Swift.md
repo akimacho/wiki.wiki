@@ -15,6 +15,106 @@ CおよびC++と同じようにコメントができます。
 // C++ style
 ```
 
+## 制御構造
+
+### if
+
+```swift
+if condition1 {
+  // ...
+} else if condition2 {
+  // ...
+} else {
+  // ...
+}
+```
+
+### switch
+
+```swift
+switch expr {
+case pat1:
+  // ...
+  // break文はいらない
+case pat2:
+  // ...
+case pat3 where condtion:
+  // where conditionでパターンに制限を加える
+  // ...
+default:
+  // ...
+}
+```
+
+### for / for-in文
+
+```swift
+// C-style loop statement
+for var i = 1; i <= 50; i++ {
+    if i % 3 == 0 && i % 5 == 0 {
+        println("fizzbuzz")
+    } else if i % 3 == 0 {
+        println("fizz")
+    } else if i % 5 == 0 {
+        println("buzz")
+    } else {
+        println("\(i)")
+    }
+}
+```
+
+```swift
+// using iterator
+for i in 1...50 {
+    if i % 3 == 0 && i % 5 == 0 {
+        println("fizzbuzz")
+    } else if i % 3 == 0 {
+        println("fizz")
+    } else if i % 5 == 0 {
+        println("buzz")
+    } else {
+        println("\(i)")
+    }
+}
+```
+
+### while
+
+```
+// while statement
+var i:Int = 1;
+while i <= 50 {
+    if i % 3 == 0 && i % 5 == 0 {
+        println("fizzbuzz")
+    } else if i % 3 == 0 {
+        println("fizz")
+    } else if i % 5 == 0 {
+        println("buzz")
+    } else {
+        println("\(i)")
+    }
+    i++
+}
+```
+
+### do-while
+
+```swift
+var i:Int = 1;
+do {
+    if i % 3 == 0 && i % 5 == 0 {
+        println("fizzbuzz")
+    } else if i % 3 == 0 {
+        println("fizz")
+    } else if i % 5 == 0 {
+        println("buzz")
+    } else {
+        println("\(i)")
+    }
+    i++
+} while i <= 50
+```
+
 ## プリミティブなデータ型
 
 * Bool

@@ -13,6 +13,37 @@ println("Hello, world!");
 // C++ style
 ```
 
+## 変数宣言
+
+```swift
+// 型を明示する
+var double_var : Double = 42.42
+double_var: Double = 42.420000000000002
+// 型推論を用いる
+var double_var_v2 = 42.42
+double_var_v2: Double = 42.420000000000002
+```
+
+## 定数宣言
+
+```swift
+let pi:Double = 3.14
+pi: Double = 3.1400000000000001
+let pi_v2 = 3.14
+pi_v2: Double = 3.1400000000000001
+```
+
+## 変数・定数展開
+
+文字列リテラル中に`¥(expr)`を用いることで、変数・定数が展開される。
+
+```swift
+let name:String = "John"
+name: String = "John"
+let greeting:String = "Hello, \(name)!"
+greeting: String = "Hello, John!"
+```
+
 ## 列挙型
 
 

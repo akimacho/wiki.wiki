@@ -15,6 +15,19 @@ CおよびC++と同じようにコメントができます。
 // C++ style
 ```
 
+## プリミティブなデータ型
+
+* Bool
+* Int,Int8,Int16,Int32,Int64
+* UInt,UInt8,UInt16,UInt32,UInt64
+* Float
+* Double
+* Any
+* String
+* Character
+* Array
+* Dictionay
+
 ## 変数宣言
 
 型名を省略することができます。
@@ -29,6 +42,11 @@ double_var_v2: Double = 42.420000000000002
 ```
 
 ## 定数宣言
+
+```swift
+let 定数名: 型 = 式
+var 変数名: 型 = 式
+```
 
 ```swift
 let pi:Double = 3.14
@@ -46,6 +64,20 @@ let name:String = "John"
 name: String = "John"
 let greeting:String = "Hello, \(name)!"
 greeting: String = "Hello, John!"
+```
+
+## 文字列
+
+文字列に対して、`+`演算子や`+=`演算子を利用することができる
+
+```swift
+"abc" + "efg"
+$R1: String = "abcefg"
+let first_name = "takuya"
+let last_name = "kimura"
+var name = ""
+name += first_name + " " + last_name
+R3: String = "takuya kimura"
 ```
 
 ## 配列
@@ -147,6 +179,10 @@ $R8: ArraySlice<String> = 7 values {
 ```swift
 var nature_constants : Dictionary = [
   "pi" : 3.14, 
+  "e"  : 2.71
+]
+var nature_constants = [
+  "pi" : 3.14,
   "e"  : 2.71
 ]
 nature_constants: [String : Double] = 2 key/value pairs {

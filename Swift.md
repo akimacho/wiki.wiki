@@ -590,8 +590,10 @@ func bubbleSort(inout arr: [Int]) {
         }
     }
 }
+
 bubbleSort
 $R0: inout [Int] -> () = ($__lldb_expr2`__lldb_expr_1.bubbleSort (inout Swift.Array<Swift.Int>) -> () at repl.swift:1)
+
 var myArr: [Int] = [9, 4, 6, 2, 1, 8, 0, 3, 7, 5]
 myArr: [Int] = 10 values {
   [0] = 9
@@ -605,7 +607,9 @@ myArr: [Int] = 10 values {
   [8] = 7
   [9] = 5
 }
+
 bubbleSort(&myArr)
+
 myArr
 $R1: [Int] = 10 values {
   [0] = 0

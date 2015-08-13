@@ -287,7 +287,7 @@ repl.swift:22:1: error: 'String' does not have a member named '1'
 
 `argument_types -> types_of_return_value`で表される。
 
-関数の定義は、`func`を用いる。
+関数の定義は、`func`を用いる。引数は**値渡し**ない。
 
 ```swift
 func greet(name: String, hour: Int) -> String {
@@ -311,8 +311,39 @@ greet("Ken", 20)
 $R2: String = "Good evening, Ken!"
 greet("Aki", 3)
 $R0: String = "Good evening, Aki!"
-greet("Gozilla", -1)
-$R1: String = "Good bye, Gozilla!"
+greet("Godzilla", -1)
+$R1: String = "Good bye, Godzilla!"
+```
+
+```swift
+let greeting : (String, Int) -> String = greet
+greeting: (String, Int) -> String = ($__lldb_expr2`__lldb_expr_1.greet (Swift.String, Swift.Int) -> Swift.String at repl.swift:1)
+greeting("Amy", 13)
+$R2: String = "Good afternoon, Amy!"
+```
+
+関数の引数はデフォルトでは定数なので、関数内で値を変更する場合は仮引数の宣言時に`var`を付加する。
+
+```swift
+func greet(name: String, hour: Int) -> String {
+  if name == "Godzilla" {
+    name = "Mothra"
+  }
+  if 4 <= hour && hour < 12 {
+    return "Good morning, \(name)!"
+  } else if 12 <= hour && hour < 20 {
+    return "Good afternoon, \(name)!"
+  } else if 20 <= hour && hour <= 24
+         || 0 <= hour && hour < 4 {
+    return "Good evening, \(name)!"
+  } else {
+    return "Good bye, \(name)!"
+  }
+}
+greet
+$R0: (String, Int) -> String = ($__lldb_expr3`__lldb_expr_2.greet (Swift.String, Swift.Int) -> Swift.String at repl.swift:1)
+greet("Godzilla", -1)
+$R1: String = "Good bye, Mothra!"
 ```
 
 ## 型エイリアス

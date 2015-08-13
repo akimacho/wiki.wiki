@@ -78,6 +78,8 @@ let last_name = "kimura"
 var name = ""
 name += first_name + " " + last_name
 R3: String = "takuya kimura"
+count(name)
+$R4: Int = 13
 ```
 
 ## 配列
@@ -226,6 +228,12 @@ var null_dictionary = [:]
 repl.swift:1:23: error: type of expression is ambiguous without more context
 var null_dictionary = [:]
 ```
+
+## 複合型
+
+* 名前付き型(named type) ... 
+* 複合型(compond type) ... 
+
 ## 列挙型
 
 

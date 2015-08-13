@@ -404,7 +404,7 @@ msg: String? = nil
 
 `argument_types -> types_of_return_value`で表される。
 
-関数の定義は、`func`を用いる。引数は**値渡し**ない。
+関数の定義は、`func`を用いる。引数は**値渡し**しかない。
 
 ```swift
 func greet(name: String, hour: Int) -> String {
@@ -627,11 +627,79 @@ $R1: [Int] = 10 values {
 
 ### クロージャ
 
-クロージャとは、コードブロック`{}`を指す。
+クロージャとは、コードブロック`{}`を指す。以下の要素が必要となる。
 
 * 引数
 * 戻り値
-* `in`
+* 本体の処理の間に`in`
+
+型推論を用いてコードを簡略化することができるが、IDEの恩恵が受けにくいのではないか。
+
+map()を使った例
+
+```swift
+let ArrLangs = ["c", "perl", "swift", "haskell"]
+ArrLangs: [String] = 4 values {
+  [0] = "c"
+  [1] = "perl"
+  [2] = "swift"
+  [3] = "haskell"
+}
+ArrLangs.map({
+    (str: String) -> String in
+    return str.uppercaseString
+})
+$R2: [String] = 4 values {
+  [0] = "C"
+  [1] = "PERL"
+  [2] = "SWIFT"
+  [3] = "HASKELL"
+}
+ArrLangs.map({
+    str in
+    return str.uppercaseString
+})
+$R3: [String] = 4 values {
+  [0] = "C"
+  [1] = "PERL"
+  [2] = "SWIFT"
+  [3] = "HASKELL"
+}
+ArrLangs.map{$0.uppercaseString}
+$R6: [String] = 4 values {
+  [0] = "C"
+  [1] = "PERL"
+  [2] = "SWIFT"
+  [3] = "HASKELL"
+}
+```
+
+sorted()を使った例
+
+sorted()は
+
+* 第1引数 ... 配列
+* 第2引数 ... Bool型を返す関数 or クロージャ
+
+```swift
+var myArr: [Int] = [9, 4, 6, 2, 1, 8, 0, 3, 7, 5]
+sorted(myArr, {
+    (x:Int, y:Int) -> Bool in
+    return x < y// 昇順
+})
+$R1: [Int] = 10 values {
+  [0] = 0
+  [1] = 1
+  [2] = 2
+  [3] = 3
+  [4] = 4
+  [5] = 5
+  [6] = 6
+  [7] = 7
+  [8] = 8
+  [9] = 9
+}
+```
 
 ---
 

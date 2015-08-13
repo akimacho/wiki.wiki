@@ -1,4 +1,21 @@
+## 標準出力
+
+`println()`
+
+```swift
+println("Hello, world!");
+```
+
+## コメント
+
+```swift
+/* C style */
+// C++ style
+```
+
 ## 列挙型
+
+
 
 ## クラス
 

@@ -2,6 +2,12 @@
 
 https://metacpan.org/pod/Teng
 
+## DBクラス
+
+## DBスキーマクラス
+
+## 列クラス
+
 ## do
 
 https://metacpan.org/pod/Teng#teng-do-sql-option-bind_values

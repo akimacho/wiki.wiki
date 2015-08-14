@@ -499,3 +499,5 @@ get 'ua' => sub {
 # 参考
 
 tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)
+
+http://akihiro0228.hatenablog.com/entry/2015/04/18/140458

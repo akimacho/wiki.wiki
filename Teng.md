@@ -4,9 +4,85 @@ https://metacpan.org/pod/Teng
 
 ## DBクラス
 
+エントリポイント
+
 ## DBスキーマクラス
 
+テーブル定義を記述するクラス
+
+`Teng::Schema::Declare`のDSLを使ってTengのスキーマを定義する。
+
 ## 列クラス
+
+===
+
+# Example
+
+テーブル
+
+```sql
+CREATE TABLE IF NOT EXISTS member (
+    id           INTEGER NOT NULL PRIMARY KEY,
+    name         VARCHAR(255)
+);
+```
+
+DBクラス
+
+```perl
+# lib/MyApp/DB.pm
+package MyApp::DB;
+use strict;
+use warnings;
+use utf8;
+use parent qw(Teng);
+
+# プラグイン
+__PACKAGE__->load_plugin('Count');
+__PACKAGE__->load_plugin('Replace');
+__PACKAGE__->load_plugin('Pager');
+
+1;
+```
+
+DBスキーマクラス
+
+```perl
+package MyApp::DB::Schema;
+use strict;
+use warnings;
+use utf8;
+
+use Teng::Schema::Declare;
+
+base_row_class 'Teng::DB::Row';
+
+table {
+    name 'member';
+    pk 'id';
+    columns qw(id name);
+};
+
+# other tables ...
+
+1;
+```
+
+行クラス
+
+Rowが行、Columnが列。両者が交わる部分がフィールド
+
+```perl
+package MyApp::DB::Row;
+use strict;
+use warnings;
+use utf8;
+use parent qw(Teng::Row);
+
+1;
+```
+
+===
 
 ## do
 

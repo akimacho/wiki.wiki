@@ -488,6 +488,13 @@ get 'ua' => sub {
 * [Amon2 - metacpan](https://metacpan.org/pod/Amon2)
 * [Amon2 6.11 documentation](http://amon.64p.org/docs.html)
 * [Amon2によるWebアプリケーションの高速開発 - Perl Hackers Hub](https://gihyo.jp/dev/serial/01/perl-hackers-hub/001801)
+* [軽量フレームワークAmon２入門 (1)](http://blog.64p.org/entry/20110712/1310422559)
+* [軽量フレームワークAmon２入門 (2)](http://blog.64p.org/entry/20110713/1310510015)
+* [軽量フレームワークAmon２入門 (3)](http://blog.64p.org/entry/20110714/1310600765)
+* [軽量フレームワークAmon２入門 (4)](http://blog.64p.org/entry/20110715/1310600765)
+* [軽量フレームワークAmon２入門 (5)](http://blog.64p.org/entry/20110719/1311064040)
+* [軽量フレームワークAmon２入門 (6)](http://blog.64p.org/entry/20111017/1318805026)
+* [軽量フレームワークAmon２入門 (7)](http://blog.64p.org/entry/20111120/1321783228)
 
 # 参考
 

@@ -1,1 +1,1 @@
-# DBIx::QueryLog
+https://metacpan.org/pod/DBIx::QueryLog

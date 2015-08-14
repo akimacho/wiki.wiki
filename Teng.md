@@ -12,7 +12,9 @@ https://metacpan.org/pod/Teng
 
 `Teng::Schema::Declare`のDSLを使ってTengのスキーマを定義する。
 
-## 列クラス
+## 行クラス
+
+なくてもいいのか？
 
 ===
 

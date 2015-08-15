@@ -481,7 +481,15 @@ get 'ua' => sub {
 * [Amon2::Web::Request](https://metacpan.org/pod/Amon2::Web::Request)
 * [Plack::Request](https://metacpan.org/pod/Plack::Request)
 
----
+===
+
+# Amon2::Util
+
+[metacpan](https://metacpan.org/pod/distribution/Amon2/lib/Amon2/Util.pm#DESCRIPTION)
+
+[Source](https://metacpan.org/source/TOKUHIROM/Amon2-6.12/lib/Amon2/Util.pm)
+
+===
 
 ## 参考
 

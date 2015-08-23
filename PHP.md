@@ -1,3 +1,12 @@
+# バージョン
+
+```
+$ php -v
+PHP 5.6.12 (cli) (built: Aug 23 2015 18:49:45)
+Copyright (c) 1997-2015 The PHP Group
+Zend Engine v2.6.0, Copyright (c) 1998-2015 Zend Technologies
+```
+
 # DB操作系関数
 
 ## mysql_query($sql)
@@ -64,4 +73,5 @@ exit;
 $query_paramator = $_POST['qeury'];
 ```
 
+#
 

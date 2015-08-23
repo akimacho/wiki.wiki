@@ -73,5 +73,9 @@ exit;
 $query_paramator = $_POST['qeury'];
 ```
 
-#
+# define 
+
+http://php.net/manual/ja/function.define.php
+
+
 

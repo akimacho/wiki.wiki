@@ -2,6 +2,16 @@
 
 * [Gitリモートリポジトリの作り方 - Qiita](http://qiita.com/nekogeruge_987/items/326ba157d5552f0076be)
 
+# 初期設定
+
+```
+$ git config --global user.name "your name"
+$ git config --glocal user.email "your mail address"
+$ git config --global color.ui auto
+```
+
+設定ファイルは、`~/.gitconfig`にある
+
 # non-fast-forwardの解消
 
 * [Non-Fast-Forward Push の解決](http://linux.keicode.com/prog/git-resolve-non-fast-forward-push-problem.php)

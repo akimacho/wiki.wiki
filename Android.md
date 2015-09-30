@@ -35,3 +35,8 @@
 ## ショートカット一覧
 
 http://qiita.com/Tazake/items/5c725a8b68d13271d43d
+
+# 参考文献
+
+* アプリを作ろうAndroid入門
+* 

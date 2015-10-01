@@ -29,6 +29,30 @@ CREATE DATEBASE IF NOT EXISTS testdb;
 GRANT ALL PRIVILEGES ON database_name.* TO hoge@localhost;
 ```
 
+## 指定したデータベースの利用
+
+```sql
+USE my_db;
+```
+
+## データベース一覧
+
+```sql
+SHOW DATABASES;
+```
+
+## テーブル一覧
+
+```sql
+SHOW TABLES;
+```
+
+## テーブルのスキーマ表示
+
+```sql
+DESCRIBE my_table;
+```
+
 ## 外部ファイルの実行
 
 ```

@@ -36,6 +36,8 @@
 
 http://qiita.com/Tazake/items/5c725a8b68d13271d43d
 
+* import文の最適化 ... Option + Command + O
+
 # 参考文献
 
 * アプリを作ろうAndroid入門

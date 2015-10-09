@@ -6,6 +6,22 @@
 
 文字列リソースと呼ばれるXML形式のファイル。
 
+# View
+
+android.view.View
+
+# Canvas
+
+The Canvas class holds the "draw" calls. To draw something, you need 4 basic components: A Bitmap to hold the pixels, a Canvas to host the draw calls (writing into the bitmap), a drawing primitive (e.g. Rect, Path, text, Bitmap), and a paint (to describe the colors and styles for the drawing).
+
+# Color
+
+The Color class defines methods for creating and converting color ints.
+
+# AppCompatActivity
+
+Base class for activities that use the support library action bar features.
+
 # Activityクラス
 
 基本機能を持ち、1つの画面を表すクラス。

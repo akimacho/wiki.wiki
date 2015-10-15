@@ -64,6 +64,7 @@ Base class for activities that use the support library action bar features.
 http://qiita.com/Tazake/items/5c725a8b68d13271d43d
 
 * import文の最適化 ... Option + Command + O
+* オーバーライドするメソッドの表示 ... control(⌃) + o
 
 # 参考文献
 

@@ -55,3 +55,5 @@ reject_unknown_helo_hostname
 ```
 
 http://dev.classmethod.jp/cloud/aws/mail_server_with_postfix_and_dovecot/
+
+http://www.sakura-vps.net/postfix-settings-for-sakura-vps/

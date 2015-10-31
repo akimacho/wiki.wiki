@@ -53,3 +53,5 @@ reject_unknown_helo_hostname
 ```
 # service postfix stop
 ```
+
+http://dev.classmethod.jp/cloud/aws/mail_server_with_postfix_and_dovecot/

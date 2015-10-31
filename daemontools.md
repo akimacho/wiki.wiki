@@ -2,12 +2,11 @@
 
 デーモンプロセスの管理を行うツール群
 
-## デーモンの新規作成
-
-```
-```
-
 ## デーモンの開始
+
+```
+# ln path/to/app /service
+```
 
 ## デーモンの停止
 
@@ -38,6 +37,10 @@
 http://wata.blog.jp/archives/1674163.html
 
 http://www.emaillab.org/djb/daemontools/daemontools-howto.html
+
+## multilog
+
+http://keisyu.hateblo.jp/entry/2014/02/12/234834
 
 ## インストール
 

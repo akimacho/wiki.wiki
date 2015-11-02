@@ -53,6 +53,10 @@ http://keisyu.hateblo.jp/entry/2014/02/12/234834
 * [CentOS6.4にmemcachedを入れた。](http://itochin2.hatenablog.com/entry/2014/01/26/151224)
 * 
 
+## デプロイ
+
+http://wata.blog.jp/archives/1674163.html
+
 ## RPM
 
 * [kteru/daemontools-rpm](https://github.com/kteru/daemontools-rpm)

@@ -509,3 +509,7 @@ get 'ua' => sub {
 tokuhirom、”Amon2によるWebアプリケーションの高速開発”(『Perl徹底攻略』、pp.44-49)
 
 http://akihiro0228.hatenablog.com/entry/2015/04/18/140458
+
+https://github.com/perl-entrance-org/Perl-Entrance-Textbook/blob/master/amon2/1.md
+
+https://github.com/perl-entrance-org/Perl-Entrance-Textbook/blob/master/amon2/2.md

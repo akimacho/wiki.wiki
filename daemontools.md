@@ -38,13 +38,15 @@ http://wata.blog.jp/archives/1674163.html
 
 http://www.emaillab.org/djb/daemontools/daemontools-howto.html
 
+https://unoh.github.io/2008/07/24/daemontools.html
+
+http://blog.teksol.info/pages/daemontools/best-practices
+
 ## multilog
 
 http://keisyu.hateblo.jp/entry/2014/02/12/234834
 
 http://www.marronkun.net/linux/other/daemontools_000040.html
-
-
 
 ## インストール
 

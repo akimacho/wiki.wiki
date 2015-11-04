@@ -42,6 +42,10 @@ http://www.emaillab.org/djb/daemontools/daemontools-howto.html
 
 http://keisyu.hateblo.jp/entry/2014/02/12/234834
 
+http://www.marronkun.net/linux/other/daemontools_000040.html
+
+
+
 ## インストール
 
 * [centos6.5にdaemon toolsをインストールする](http://joppot.info/2014/07/22/1777)

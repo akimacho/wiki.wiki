@@ -1,1 +1,1 @@
-Welcome to the wiki wiki!
+Welcome to the [akimacho](https://github.com/akimacho)'s wiki!

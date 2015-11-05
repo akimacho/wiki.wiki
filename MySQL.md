@@ -1,10 +1,3 @@
-# MySQL
-
-http://dev.mysql.com/doc/refman/5.6/en/
-
-http://dev.mysql.com/doc/refman/5.6/ja/
-
-http://blog.ybbo.net/2014/01/22/【シンプル】centos6にmysql5-6をyumで簡単にインストールする/
 
 ## 起動
 
@@ -102,3 +95,11 @@ default-character-set=utf8
 log-error=/var/log/mysqld.log
 pid-file=/var/run/mysqld/mysqld.pid
 ```
+
+# 参考
+
+http://dev.mysql.com/doc/refman/5.6/en/
+
+http://dev.mysql.com/doc/refman/5.6/ja/
+
+http://blog.ybbo.net/2014/01/22/【シンプル】centos6にmysql5-6をyumで簡単にインストールする/

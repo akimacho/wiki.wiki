@@ -76,6 +76,7 @@ $ vagrant destroy
 
 ```
 $ vagrant package
+$ vagrant box add amon2box amon2.box
 ```
 
 ### プロビジョニング

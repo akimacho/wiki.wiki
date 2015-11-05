@@ -4,6 +4,21 @@ http://dev.mysql.com/doc/refman/5.6/en/
 
 http://dev.mysql.com/doc/refman/5.6/ja/
 
+http://blog.ybbo.net/2014/01/22/【シンプル】centos6にmysql5-6をyumで簡単にインストールする/
+
+## 起動
+
+```
+# service mysqld start
+# chkconfig mysqld on
+```
+
+## 停止
+
+```
+# service mysqld stop
+```
+
 ## ログイン
 
 ```bash

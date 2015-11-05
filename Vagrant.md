@@ -72,6 +72,12 @@ $ vagrant suspend
 $ vagrant destroy
 ```
 
+### パッケージの作成
+
+```
+$ vagrant package
+```
+
 ### プロビジョニング
 
 provisioning : 準備、提供、設備

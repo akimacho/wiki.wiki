@@ -1,7 +1,7 @@
 ## インストール
 
 ```
-# 
+# yum install mysql mysql-devel mysql-server mysql-utilities
 ```
 
 ## 起動
@@ -15,6 +15,12 @@
 
 ```
 # mysql_secure_installation
+```
+
+## 再起動
+
+```
+# service mysqld restart
 ```
 
 ## 停止

@@ -76,3 +76,29 @@ Database changed
 mysql> source foo.sql
 mysql> ./foo.sql # also ok!
 ```
+
+## my.cnf
+
+```
+[mysqld]
+datadir=/var/lib/mysql
+socket=/var/lib/mysql/mysql.sock
+
+symbolic-links=0
+
+sql_mode=NO_ENGINE_SUBSTITUTION,STRICT_TRANS_TABLES
+
+character-set-server = utf8
+default-storage-engine=innodb
+innodb_file_per_table
+
+[mysql]
+default-character-set=utf8
+
+[mysqldump]
+default-character-set=utf8
+
+[mysqld_safe]
+log-error=/var/log/mysqld.log
+pid-file=/var/run/mysqld/mysqld.pid
+```

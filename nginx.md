@@ -42,7 +42,7 @@ http {
     keepalive_timeout  65;
     gzip  on;
     upstream myapp {
-        server 192.168.33.13;
+        server 127.0.0.1:8008;
     }
     include /etc/nginx/conf.d/*.conf;
 }

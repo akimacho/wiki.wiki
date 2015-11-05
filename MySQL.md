@@ -1,9 +1,20 @@
+## インストール
+
+```
+# 
+```
 
 ## 起動
 
 ```
 # service mysqld start
 # chkconfig mysqld on
+```
+
+## 初期設定
+
+```
+# mysql_secure_installation
 ```
 
 ## 停止

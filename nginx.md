@@ -73,3 +73,18 @@ server {
 ```
 
 http://qiita.com/utano320/items/0c0d9b84a9a28525bcb9
+
+## チューニング
+
+## 参考
+
+* [nginxでDDoS対策をする方法 | Boiler Room](http://takeshiyako.blogspot.jp/2015/10/nginx-ddos.html)
+* [Nginxでメンテナンスページ用意する技](http://blog.kenjiskywalker.org/blog/2015/03/12/nginx-maintenance/)
+* [実践nginx〜メルカリの場合〜](https://speakerdeck.com/cubicdaiya/shi-jian-nginx-merukarifalsechang-he)
+* [Nginxでリバースプロキシを設定する](http://9ensan.com/blog/server/sakura-vps-nginx-reverse-proxy/)
+* [入門！ nginx](http://shim0mura.hatenadiary.jp/entry/20120110/1326198429)
+* [さくらのVPS（CentOS）にnginxリバースプロキシを入れて高速化する方法](http://web-tsukuru.com/13)
+* [nginx】レスポンスタイムアウトの設定メモ](http://vatchcjplog.blog.shinobi.jp/nginx/%E3%80%90nginx%E3%80%91%E3%83%AC%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B9%E3%82%BF%E3%82%A4%E3%83%A0%E3%82%A2%E3%82%A6%E3%83%88%E3%81%AE%E8%A8%AD%E5%AE%9A%E3%83%A1%E3%83%A2)
+* [nginx | archlinux JAPAN](https://wiki.archlinuxjp.org/index.php/Nginx)
+* [nginx最大パフォーマンスを出すための基本設定](http://nodejs.osser.jp/server/nginx-max-performance/)
+* []()

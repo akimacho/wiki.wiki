@@ -22,7 +22,7 @@ https://developer.apple.com/jp/documentation/iTunesConnect_Guide.pdf
 
 ## サンプル
 
-```
+```swift
 import UIKit
 import iAd // for advertisement
 

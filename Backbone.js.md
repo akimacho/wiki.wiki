@@ -63,3 +63,15 @@ var Contact = Backbone.Model.extend({
         console.log('aaa exists');
     }
 ```
+
+## イベント
+
+イベント一覧
+
+http://backbonejs.org/#Events
+
+# 参考
+
+* [backbone](http://backbonejs.org/)
+* http://dotinstall.com/lessons/basic_backbonejs
+* 
